@@ -1,0 +1,18 @@
+// Code your testbench here
+// or browse Examples
+module odd_parity_checker_tb();
+  reg a,b,c,p;
+  wire f;
+  odd_parity_checker dut(a,b,c,p,f);
+  initial begin 
+    $dumpfile("wave.vcd");   
+    $dumpvars();
+    $display(" data  |  error ");
+    for(int i=0;i<16;i=i+1) begin
+      {a,b,c,p}=i;
+      #5
+      $display(" %b  |  %b  ",{a,b,c,p},f);
+    end
+  end
+endmodule
+      

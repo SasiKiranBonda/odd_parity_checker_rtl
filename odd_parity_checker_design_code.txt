@@ -1,0 +1,6 @@
+// Code your design here
+module odd_parity_checker(a,b,c,p,f);
+  input a,b,c,p;
+  output f;
+  assign f=(~(a^b^c^p));
+endmodule
